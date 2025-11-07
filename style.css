@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+    color: aliceblue;
+    font: size 20px; ;
+}
+img{
+    display: block; margin: auto;
+}
+div{
+    text-align: center;
+    font-size: large;
+}
+p{
+    text-align: right;
+    font-size: large;
+    
+}
+a{
+    font-size: 35px;
+    color: aliceblue;
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+}
+mark{
+background-color: rgb(87, 87, 94);
+font-size: 35px;
+}
+h2{
+    font-size: 35px;
+   text-align: left;
+}
+h3{
+    font-size: 35px;
+}
